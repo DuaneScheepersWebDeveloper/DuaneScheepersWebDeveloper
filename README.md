@@ -98,10 +98,10 @@ With a background in both development and IT support, I understand technology fr
 
 ## 📊 GitHub Stats
 
-<!-- Replace YOUR-DOMAIN with the Domains URL from your own Vercel deployment of github-readme-stats -->
+<!-- These cards are generated daily by .github/workflows/stats.yml -->
 <p align="center">
-  <img height="165" src="https://YOUR-DOMAIN.vercel.app/api?username=DuaneScheepersWebDeveloper&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://YOUR-DOMAIN.vercel.app/api/top-langs?username=DuaneScheepersWebDeveloper&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="180" src="./stats/overview.svg" alt="GitHub stats" />
+  <img height="180" src="./stats/languages.svg" alt="Most used languages" />
 </p>
 
 ---
