@@ -94,17 +94,6 @@ With a background in both development and IT support, I understand technology fr
 ![Networking](https://img.shields.io/badge/Networking-005571?style=flat-square&logo=cisco&logoColor=white)
 ![Hardware](https://img.shields.io/badge/Hardware_Troubleshooting-555555?style=flat-square&logo=intel&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<!-- These cards are generated daily by .github/workflows/stats.yml -->
-<p align="center">
-  <img height="180" src="./stats/overview.svg" alt="GitHub stats" />
-  <img height="180" src="./stats/languages.svg" alt="Most used languages" />
-</p>
-
----
 
 ## 🥋 Outside of Code
 
